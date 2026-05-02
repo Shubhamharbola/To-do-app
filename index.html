@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo App</title>
+</head>
+<body>
+
+  <h2>Todo App</h2>
+
+  <!-- Add Task -->
+  <input id="taskInput" placeholder="Enter task">
+  <button onclick="addTaskFromUI()">Add</button>
+
+  <!-- Delete Task -->
+  <input id="deleteIndex" placeholder="Delete index">
+  <button onclick="deleteFromUI()">Delete</button>
+
+  <!-- Edit Task -->
+  <input id="editIndex" placeholder="Index">
+  <input id="editText" placeholder="New text">
+  <button onclick="editFromUI()">Edit</button>
+
+  <!-- Mark Done -->
+  <input id="doneIndex" placeholder="Index">
+  <button onclick="markDoneFromUI()">Mark Done</button>
+
+  <h3>Task list</h3>
+
+<ul id="taskList"></ul>
+  <script src="index.js"></script>
+
+</body>
+</html>
